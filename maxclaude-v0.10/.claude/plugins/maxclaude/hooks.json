@@ -1,1 +1,0 @@
-{"SessionStart":[{"matcher":"","hooks":[{"type":"command","command":"python C:/Users/wuser/.claude/plugins/maxclaude/hooks/sessionStart.py","timeout":2000}]}]}
