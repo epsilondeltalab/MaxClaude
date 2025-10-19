@@ -1,0 +1,8 @@
+[1760823807.083] === Hook started ===
+[1760823807.120] ModLoader imported
+[1760823807.120] Stdin read: ['prompt', 'cwd']
+[1760823807.120] Config path: C:\Users\wuser\MaxClaude\maxclaude-v0.10\.claude\plugins\maxclaude\config.json
+[1760823807.135] ModLoader initialized: 0 mods loaded
+[1760823807.135] Executing on_user_prompt_submit...
+[1760823807.135] Hook executed, output length: 0
+[1760823807.136] === Hook completed successfully ===

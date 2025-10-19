@@ -1,0 +1,21 @@
+{
+  "name": "budget-protector",
+  "version": "1.0.0",
+  "description": "JITBP mod teaching resource awareness through graduated token budget warnings",
+  "author": "MaxClaude Research Team",
+  "enabled": true,
+  "hooks": ["before_send"],
+  "config": {
+    "budget": 50000,
+    "thresholds": [35000, 40000, 43000, 45000],
+    "token_counting_method": "approximation",
+    "track_learning": true,
+    "log_file": "budget_protector.jsonl",
+    "subscription_tracking": {
+      "enabled": true,
+      "subscription_limit": 350000,
+      "period": "week",
+      "storage_file": "../../.claude-tools/.subscription_usage.jsonl"
+    }
+  }
+}

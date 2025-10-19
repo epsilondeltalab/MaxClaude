@@ -1,0 +1,1 @@
+{"SessionStart":[{"matcher":"","hooks":[{"type":"command","command":"python hooks/sessionStart.py","timeout":2000}]}]}

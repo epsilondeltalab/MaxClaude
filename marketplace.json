@@ -1,0 +1,31 @@
+{
+  "name": "maxclaude-development-marketplace",
+  "owner": {
+    "name": "MaxClaude Team",
+    "email": "maxclaude@example.com"
+  },
+  "plugins": [
+    {
+      "name": "maxclaude-v0.10",
+      "source": "./maxclaude-v0.10/.claude/plugins/maxclaude",
+      "description": "MaxClaude v0.10 - Stable release with RAG context injection, budget protection, and extensible mod system",
+      "version": "0.10.0",
+      "author": {
+        "name": "MaxClaude Team"
+      },
+      "license": "MIT",
+      "tags": ["productivity", "rag", "context", "mods"]
+    },
+    {
+      "name": "maxclaude-v0.11",
+      "source": "./maxclaude-v0.11/.claude/plugins/maxclaude",
+      "description": "MaxClaude v0.11 - Active development version (work in progress)",
+      "version": "0.11.0-dev",
+      "author": {
+        "name": "MaxClaude Team"
+      },
+      "license": "MIT",
+      "tags": ["productivity", "rag", "context", "mods", "development"]
+    }
+  ]
+}

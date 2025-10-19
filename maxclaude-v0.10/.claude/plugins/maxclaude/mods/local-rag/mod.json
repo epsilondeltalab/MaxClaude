@@ -1,0 +1,26 @@
+{
+  "name": "local-rag",
+  "version": "1.0.0",
+  "description": "Per-project semantic search with embeddings",
+  "author": "MaxClaude",
+  "hooks": ["before_send"],
+  "enabled": true,
+  "config": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 3,
+    "auto_index": true,
+    "auto_inject": true,
+    "extensions": [".py", ".md", ".txt", ".json", ".yaml", ".yml"],
+    "exclude_dirs": [
+      ".git",
+      "__pycache__",
+      ".pytest_cache",
+      "node_modules",
+      "venv",
+      ".venv",
+      ".MaxClaude",
+      "dist",
+      "build"
+    ]
+  }
+}

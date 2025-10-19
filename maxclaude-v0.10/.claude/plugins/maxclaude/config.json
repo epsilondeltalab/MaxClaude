@@ -1,0 +1,7 @@
+{
+  "enabled_mods": [],
+  "subscription_limit_weekly": 350000,
+  "debug_mode": true,
+  "verbose_mode": true,
+  "_comment": "All mods disabled for debugging"
+}
